@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var details={//object concept
+            name:"Sumayya",
+            age:"20",
+            gender:"f",
+        }
+        var arr=[1,2,3,4,5,6,7,8,9];//array concept
+        document.writeln("<br>",arr[5]);//calling only one i.e 5th index element
+        for(var s in arr)//for in concept for calling all elements in array
+        {
+            document.writeln("<br>",arr[s]);
+        }
+        document.writeln("The Object result:",details.name);//calling one object 
+        for(var s in details)//calling all objects
+        {
+        document.writeln("<br>",details[s]);
+        }
+    </script>
+</body>
+</html>
